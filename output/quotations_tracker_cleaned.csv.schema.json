@@ -1,0 +1,82 @@
+{
+  "fields": [
+    {
+      "name": "quotation_number",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "quotation_date",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "quotation_amount",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "adjusted_amount",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "client_name",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "client_uuid",
+      "type": "string",
+      "format": "uuid"
+    },
+    {
+      "name": "client_number",
+      "type": "integer",
+      "format": "default"
+    },
+    {
+      "name": "origin_country",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "destination_country",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "shipping_type",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "notes",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "assigned_by",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "quotation_amount_numeric",
+      "type": "number",
+      "format": "default"
+    },
+    {
+      "name": "quotation_currency",
+      "type": "string",
+      "format": "default"
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

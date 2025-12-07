@@ -1,0 +1,67 @@
+{
+  "fields": [
+    {
+      "name": "visit_date",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "contact_person",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "client_name",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "client_uuid",
+      "type": "string",
+      "format": "uuid"
+    },
+    {
+      "name": "contact_number",
+      "type": "integer",
+      "format": "default"
+    },
+    {
+      "name": "email",
+      "type": "string",
+      "format": "email"
+    },
+    {
+      "name": "product_service",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "address",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "shipping_type",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "partnership_potential",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "remarks",
+      "type": "string",
+      "format": "default"
+    },
+    {
+      "name": "follow_up",
+      "type": "string",
+      "format": "default"
+    }
+  ],
+  "missingValues": [
+    ""
+  ]
+}

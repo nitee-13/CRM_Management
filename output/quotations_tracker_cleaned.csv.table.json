@@ -1,0 +1,139 @@
+{
+  "columns": [
+    {
+      "field": "quotation_number",
+      "title": "quotation_number",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 177
+    },
+    {
+      "field": "quotation_date",
+      "title": "quotation_date",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 155
+    },
+    {
+      "field": "quotation_amount",
+      "title": "quotation_amount",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "number",
+      "headerSort": true,
+      "width": 176
+    },
+    {
+      "field": "adjusted_amount",
+      "title": "adjusted_amount",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 170
+    },
+    {
+      "field": "client_name",
+      "title": "client_name",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 237
+    },
+    {
+      "field": "client_uuid",
+      "title": "client_uuid",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 303
+    },
+    {
+      "field": "client_number",
+      "title": "client_number",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "number",
+      "headerSort": true,
+      "width": 153
+    },
+    {
+      "field": "origin_country",
+      "title": "origin_country",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 151
+    },
+    {
+      "field": "destination_country",
+      "title": "destination_country",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 186
+    },
+    {
+      "field": "shipping_type",
+      "title": "shipping_type",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 150
+    },
+    {
+      "field": "status",
+      "title": "status",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 98
+    },
+    {
+      "field": "notes",
+      "title": "notes",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 526
+    },
+    {
+      "field": "assigned_by",
+      "title": "assigned_by",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 139
+    },
+    {
+      "field": "quotation_amount_numeric",
+      "title": "quotation_amount_numeric",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "number",
+      "headerSort": true,
+      "width": 236
+    },
+    {
+      "field": "quotation_currency",
+      "title": "quotation_currency",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 184
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+quotation_number,quotation_date,quotation_amount,adjusted_amount,client_name,client_uuid,client_number,origin_country,destination_country,shipping_type,status,notes,assigned_by,quotation_amount_numeric,quotation_currency
+Alawal 001,20/8/2024,6518.7,,Silsal,1222f50f-8bc1-430f-89b1-9f0407ad7833,92398205,Oman,Spain,Air Freight,Confirmed,,,6518.7,OMR
+Alawal 002,22/8/2024,90 OMR,,Silsal,1222f50f-8bc1-430f-89b1-9f0407ad7833,92398205,Jordan,Oman,Air Freight,Confirmed,,,90.0,OMR
+Alawal 003,21/8/2024,"1,850.00",,Mahmoud Alameer,cbfab333-0e29-4ddc-933f-2d37585cbfe2,790524924,Jordan,Oman,Land,Cancelled,The client canceled the shipment,Jehad,1850.0,OMR
+Alawal 004,,170 OMR,,Eggs Ahmed,bba3db53-eae8-47ae-b053-4289f328afdc,,,,,,,,170.0,OMR
+Alawal 005,25/8/2024,,,Jahan Zaib,0dbcf36f-8b5d-472e-9573-84570fa13502,77379150,Muscat,Pakistan,Air Freight,Cancelled,,,,
+Alawal 006,26/8/2024,176 OMR,,Eggs Ahmed,bba3db53-eae8-47ae-b053-4289f328afdc,94699013,Muscat,Pakistan,Air Freight,Rejected,The customer feedback its very expensive,Jehad,176.0,OMR
+Alawal 007,16/9/2024,292.68 OMR,,Muzammil uz zaman,9cf201b2-2d27-4cf7-898b-a3662ab203ae,71553101,Muscat,Milan,Air Freight,Cancelled,,,292.68,OMR
+Alawal 008,,,,,,,,,,,,,,
+Alawal 009,2/9/24,970 OMR,,Muscat Packaging Machine,10dc14c4-b876-44bb-8e4c-276f18ca8cff,71553101,China,Oman,Sea Freight,Rejected,The client already agree with main company in chaina,Jehad,970.0,OMR
+Alawal 10,17/9/2024,6 OMR,,Silsal Company,ff4fcca2-cbaf-4df5-90cf-86de2709d28f,92398205,Oman,Jordan,Express,Pending,Waiting The Approval,,6.0,OMR
+Alawal 11,18/9/2024,18 OMR,,Mr.Said,39972047-4f0b-40bc-8e84-ffdf18764452,94177886,Oman,Switzerland,Express,Confirmed,Under Shipping,,18.0,OMR
+Alawal012,25/9/2024,150 OMR,,Seha Medical Supplies,7c0ed295-fb2a-4905-bc4e-7c72e49471a1,99440890,Oman,India,Express,Rejected,The Shipment Canceld,Jehad,150.0,OMR
+Alawal013,26/9/2024,1276 OMR,,Alsaad Trading Projects LLC,10922b77-2a62-42e5-b87d-4492d9c92e8f,94177978,Oman,Turkey,Sea Freight,Pending,Waiting The Approval,Jehad,1276.0,OMR
+Alawal 014,29/9/2024,417.133 OMR,,Case bellaom,e9f55f80-b386-4957-8cad-507285704b13,97444230,Oman,Turkey,Sea Freight,Rejected,Hight ahipping rate,Jehad,417.133,OMR
+Alawal 015,29/9/2024,740.968 OMR,,Case bellaom,e9f55f80-b386-4957-8cad-507285704b13,97444230,Oman,Roterdam,Sea Freight,Rejected,Hight ahipping rate,Jehad,740.968,OMR
+Alawal 016,3/10/24,325 OMR,,Seha Medical Supplies,7c0ed295-fb2a-4905-bc4e-7c72e49471a1,99440890,Oman,UAE,Land,Pending,The shipping cost is high;,Jehad,325.0,OMR
+Alawal 017,20/10/2024,951.774 USD,,Seha Medical Supplies,7c0ed295-fb2a-4905-bc4e-7c72e49471a1,99440890,Oman,India,Air Freight,Rejected,The shipping cost is high;,Jehad,951.774,USD
+Alawal 018,28/10/24,90 OMR,,STELLAR TRADING & SERVICE LLC,65530d3a-c3a3-425c-ad6d-18d256335500,sales@stellartrad.com,India,Oman,Air Freight,Rejected,The shipping cost is high; the client received a rate of 40 OMR for the shipment.,Jehad,90.0,OMR
+Alawal 019,28/10/24,197.12 OMR,,STELLAR TRADING & SERVICE LLC,65530d3a-c3a3-425c-ad6d-18d256335500,sales@stellartrad.com,India,Oman,Air Freight,Rejected,The shipping cost is high; the client received a rate of 40 OMR for the shipment.,,197.12,OMR
+Alawal 020,29/10/24,139.85 OMR,,"STELLAR TRADING & 
+SERVICE LLC",f7332e76-3666-4f53-b5c7-0f2c7b8aba64,sales@stellartrad.com,Germany,Oman,Air Freight,Rejected,The shipping cost is high,,139.85,OMR
+ALAWAL 030,2/16/25,480.13 OMR,,SILSALNATIONAL LLC,6a52afd5-ee14-442e-b6df-dfd460634701,96892398205,SPAIN,OMAN,Air Freight,Rejected,,,480.13,OMR
+ALAWAL031,2/16/25,550.5 OMR,,MR HAMDAN,47c59b66-e3f5-4e34-842c-f9a5963e7757,95506616,oman,iraq,Sea Freight,Confirmed,,,550.5,OMR
+ALAWAL032,2/19/25,225.52 OMR,275 OMR,SILSALNATIONAL LLC,6a52afd5-ee14-442e-b6df-dfd460634701,96892398205,spain,oman,Sea Freight,,,,225.52,OMR
+ALAWAL033,2/20/25,388 OMR,438 OMR,SILSALNATIONAL LLC,6a52afd5-ee14-442e-b6df-dfd460634701,96892398205,spain,OMAN,Sea Freight,Confirmed,,,388.0,OMR
+ALAWAL034,2/26/25,119 OMR,160 OMR,SILSALNATIONAL LLC,6a52afd5-ee14-442e-b6df-dfd460634701,96892398205,Jordan,Oman,Air Freight,Confirmed,,,119.0,OMR
+ALAWAL035,3/3/25,97.88 OMR,135 OMR,SILSALNATIONAL LLC,6a52afd5-ee14-442e-b6df-dfd460634701,96892398205,UK,OMAN,Air Freight,Confirmed,,Jehad,97.88,OMR
+ALAWAL036,,,,,,,,,,,,,,
+ALAWAL037,,,,,,,,,,,,,,

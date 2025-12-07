@@ -1,0 +1,121 @@
+{
+  "columns": [
+    {
+      "minWidth": 40,
+      "download": false,
+      "formatter": "rowSelection",
+      "titleFormatter": "rowSelection",
+      "resizable": true,
+      "headerSort": false,
+      "width": 53
+    },
+    {
+      "field": "visit_date",
+      "title": "visit_date",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 120
+    },
+    {
+      "field": "contact_person",
+      "title": "contact_person",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 162
+    },
+    {
+      "field": "client_name",
+      "title": "client_name",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 197
+    },
+    {
+      "field": "client_uuid",
+      "title": "client_uuid",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 307
+    },
+    {
+      "field": "contact_number",
+      "title": "contact_number",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "number",
+      "headerSort": true,
+      "width": 164
+    },
+    {
+      "field": "email",
+      "title": "email",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 253
+    },
+    {
+      "field": "product_service",
+      "title": "product_service",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 163
+    },
+    {
+      "field": "address",
+      "title": "address",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 165
+    },
+    {
+      "field": "shipping_type",
+      "title": "shipping_type",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 150
+    },
+    {
+      "field": "partnership_potential",
+      "title": "partnership_potential",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 200
+    },
+    {
+      "field": "remarks",
+      "title": "remarks",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 209
+    },
+    {
+      "field": "follow_up",
+      "title": "follow_up",
+      "minWidth": 40,
+      "resizable": true,
+      "sorter": "string",
+      "headerSort": true,
+      "width": 415
+    }
+  ]
+}
