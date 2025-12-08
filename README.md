@@ -36,18 +36,19 @@ csv_migration/
 
 ## 🗄️ Database Tables
 
-| Table | Records | Purpose |
-|-------|---------|---------|
-| `pipeline_stages` | 8 | Sales pipeline stages |
-| `clients` | 244 | Master client data |
-| `client_visits` | 237 | Visit history |
-| `quotations` | 25 | Proposals sent |
-| `follow_ups` | - | Scheduled reminders |
-| `activities` | - | Activity timeline |
+| Table             | Records | Purpose               |
+| ----------------- | ------- | --------------------- |
+| `pipeline_stages` | 8       | Sales pipeline stages |
+| `clients`         | 244     | Master client data    |
+| `client_visits`   | 237     | Visit history         |
+| `quotations`      | 25      | Proposals sent        |
+| `follow_ups`      | -       | Scheduled reminders   |
+| `activities`      | -       | Activity timeline     |
 
 ## 🚀 Quick Start
 
 ### 1. Set up Supabase
+
 ```bash
 # Copy environment template
 cp .env.example .env
@@ -56,11 +57,13 @@ cp .env.example .env
 ```
 
 ### 2. Create Database Tables
+
 ```bash
 # Copy contents of database/schema.sql to Supabase SQL Editor and run
 ```
 
 ### 3. Import Data
+
 ```bash
 # Activate your conda environment
 conda activate parseml
@@ -71,16 +74,16 @@ python scripts/import_to_supabase.py $SUPABASE_URL $SUPABASE_KEY
 
 ## 📊 Pipeline Stages
 
-| Stage | Color | Description |
-|-------|-------|-------------|
-| Lead | 🔵 | New potential client |
-| Contacted | 🟣 | Initial contact made |
-| Qualified | 🟡 | Needs assessed |
-| Proposal Sent | 🩷 | Quotation sent |
-| Negotiation | 🔴 | Negotiating terms |
-| Active | 🟢 | Active client |
-| On Hold | ⚫ | Temporarily paused |
-| Closed | ⬛ | Deal closed |
+| Stage         | Color | Description          |
+| ------------- | ----- | -------------------- |
+| Lead          | 🔵    | New potential client |
+| Contacted     | 🟣    | Initial contact made |
+| Qualified     | 🟡    | Needs assessed       |
+| Proposal Sent | 🩷     | Quotation sent       |
+| Negotiation   | 🔴    | Negotiating terms    |
+| Active        | 🟢    | Active client        |
+| On Hold       | ⚫    | Temporarily paused   |
+| Closed        | ⬛    | Deal closed          |
 
 ## 📖 Documentation
 
