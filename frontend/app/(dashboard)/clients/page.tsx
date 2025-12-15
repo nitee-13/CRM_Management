@@ -13,7 +13,7 @@ async function getClients(search?: string, stage?: string) {
   
   let query = supabase
     .from('clients')
-    .select('*, pipeline_stages(id, name, color)')
+    .select('*, pipeline_stages(*)')
     .order('client_name')
 
   if (search) {
