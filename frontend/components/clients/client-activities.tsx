@@ -10,6 +10,8 @@ import {
   Calendar,
   Edit,
   Plus,
+  MapPin,
+  Trash2,
 } from 'lucide-react'
 import { Activity } from '@/types/database'
 
@@ -25,6 +27,9 @@ const activityIcons: Record<string, React.ElementType> = {
   meeting: Calendar,
   note: Edit,
   created: Plus,
+  visit: MapPin,
+  visit_updated: Edit,
+  visit_deleted: Trash2,
 }
 
 const activityColors: Record<string, string> = {
@@ -35,6 +40,9 @@ const activityColors: Record<string, string> = {
   meeting: 'bg-yellow-500/10 text-yellow-400',
   note: 'bg-slate-500/10 text-slate-400',
   created: 'bg-green-500/10 text-green-400',
+  visit: 'bg-green-500/10 text-green-400',
+  visit_updated: 'bg-blue-500/10 text-blue-400',
+  visit_deleted: 'bg-red-500/10 text-red-400',
 }
 
 export function ClientActivities({ activities }: ClientActivitiesProps) {

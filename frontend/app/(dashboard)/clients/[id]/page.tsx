@@ -11,6 +11,10 @@ import { ClientVisits } from '@/components/clients/client-visits'
 import { ClientQuotations } from '@/components/clients/client-quotations'
 import { ClientActivities } from '@/components/clients/client-activities'
 
+// Force dynamic rendering and disable caching
+export const dynamic = 'force-dynamic'
+export const revalidate = 0
+
 interface ClientPageProps {
   params: Promise<{ id: string }>
   searchParams: Promise<{ edit?: string }>

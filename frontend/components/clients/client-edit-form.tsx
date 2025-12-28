@@ -30,14 +30,46 @@ interface ClientEditFormProps {
 
 export function ClientEditForm({ client, stages }: ClientEditFormProps) {
   const [loading, setLoading] = useState(false)
+
+  // Parse existing shipping_type value
+  const parseShippingType = (shippingType: string | null) => {
+    if (!shippingType) return { category: '', mode: '' }
+    const parts = shippingType.split(' - ')
+    if (parts.length === 2) {
+      return { category: parts[0], mode: parts[1] }
+    }
+    return { category: '', mode: '' }
+  }
+
+  const { category: initialCategory, mode: initialMode } = parseShippingType(client.shipping_type)
+  const [shippingCategory, setShippingCategory] = useState<string>(initialCategory)
+  const [transportMode, setTransportMode] = useState<string>(initialMode)
+
   const router = useRouter()
   const supabase = createClient()
+
+  // Handle shipping category change
+  const handleShippingCategoryChange = (value: string) => {
+    setShippingCategory(value)
+    // Auto-select Land for Domestic
+    if (value === 'Domestic') {
+      setTransportMode('Land')
+    } else if (value !== shippingCategory) {
+      setTransportMode('')
+    }
+  }
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     setLoading(true)
 
     const formData = new FormData(e.currentTarget)
+
+    // Combine shipping category and transport mode
+    const shippingTypeValue = shippingCategory && transportMode
+      ? `${shippingCategory} - ${transportMode}`
+      : null
+
     const data = {
       client_name: formData.get('client_name') as string,
       contact_person: formData.get('contact_person') as string || null,
@@ -45,7 +77,7 @@ export function ClientEditForm({ client, stages }: ClientEditFormProps) {
       contact_number: formData.get('contact_number') as string || null,
       address: formData.get('address') as string || null,
       product_service: formData.get('product_service') as string || null,
-      shipping_type: formData.get('shipping_type') as string || null,
+      shipping_type: shippingTypeValue,
       stage_id: formData.get('stage_id') ? parseInt(formData.get('stage_id') as string, 10) : null,
       priority: formData.get('priority') as string || null,
       status: formData.get('status') as string || null,
@@ -127,18 +159,36 @@ export function ClientEditForm({ client, stages }: ClientEditFormProps) {
             </div>
 
             <div>
-              <Label htmlFor="shipping_type" className="text-slate-200">
+              <Label htmlFor="shipping_category" className="text-slate-200">
                 Shipping Type
               </Label>
-              <Select name="shipping_type" defaultValue={client.shipping_type || ''}>
+              <Select value={shippingCategory} onValueChange={handleShippingCategoryChange}>
                 <SelectTrigger className="bg-slate-800 border-slate-700 text-white mt-1">
-                  <SelectValue placeholder="Select type" />
+                  <SelectValue placeholder="Select shipping type" />
+                </SelectTrigger>
+                <SelectContent className="bg-slate-800 border-slate-700">
+                  <SelectItem value="International" className="text-white">International</SelectItem>
+                  <SelectItem value="Domestic" className="text-white">Domestic</SelectItem>
+                </SelectContent>
+              </Select>
+            </div>
+
+            <div>
+              <Label htmlFor="transport_mode" className="text-slate-200">
+                Transport Mode
+              </Label>
+              <Select
+                value={transportMode}
+                onValueChange={setTransportMode}
+                disabled={!shippingCategory}
+              >
+                <SelectTrigger className="bg-slate-800 border-slate-700 text-white mt-1">
+                  <SelectValue placeholder={shippingCategory ? "Select transport mode" : "Select shipping type first"} />
                 </SelectTrigger>
                 <SelectContent className="bg-slate-800 border-slate-700">
                   <SelectItem value="Air" className="text-white">Air</SelectItem>
                   <SelectItem value="Sea" className="text-white">Sea</SelectItem>
                   <SelectItem value="Land" className="text-white">Land</SelectItem>
-                  <SelectItem value="Courier" className="text-white">Courier</SelectItem>
                 </SelectContent>
               </Select>
             </div>

@@ -33,14 +33,33 @@ interface AddClientDialogProps {
 export function AddClientDialog({ children, stages }: AddClientDialogProps) {
   const [open, setOpen] = useState(false)
   const [loading, setLoading] = useState(false)
+  const [shippingCategory, setShippingCategory] = useState<string>('')
+  const [transportMode, setTransportMode] = useState<string>('')
   const router = useRouter()
   const supabase = createClient()
+
+  // Handle shipping category change
+  const handleShippingCategoryChange = (value: string) => {
+    setShippingCategory(value)
+    // Auto-select Land for Domestic
+    if (value === 'Domestic') {
+      setTransportMode('Land')
+    } else {
+      setTransportMode('')
+    }
+  }
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     setLoading(true)
 
     const formData = new FormData(e.currentTarget)
+
+    // Combine shipping category and transport mode
+    const shippingTypeValue = shippingCategory && transportMode
+      ? `${shippingCategory} - ${transportMode}`
+      : null
+
     const data = {
       client_name: formData.get('client_name') as string,
       contact_person: formData.get('contact_person') as string || null,
@@ -48,7 +67,7 @@ export function AddClientDialog({ children, stages }: AddClientDialogProps) {
       contact_number: formData.get('contact_number') as string || null,
       address: formData.get('address') as string || null,
       product_service: formData.get('product_service') as string || null,
-      shipping_type: formData.get('shipping_type') as string || null,
+      shipping_type: shippingTypeValue,
       stage_id: formData.get('stage_id') ? parseInt(formData.get('stage_id') as string, 10) : 1,
       priority: formData.get('priority') as string || 'Medium',
       notes: formData.get('notes') as string || null,
@@ -61,14 +80,25 @@ export function AddClientDialog({ children, stages }: AddClientDialogProps) {
     } else {
       toast.success('Client created successfully')
       setOpen(false)
+      setShippingCategory('')
+      setTransportMode('')
       router.refresh()
     }
 
     setLoading(false)
   }
 
+  // Reset form when dialog closes
+  const handleOpenChange = (newOpen: boolean) => {
+    setOpen(newOpen)
+    if (!newOpen) {
+      setShippingCategory('')
+      setTransportMode('')
+    }
+  }
+
   return (
-    <Dialog open={open} onOpenChange={setOpen}>
+    <Dialog open={open} onOpenChange={handleOpenChange}>
       <DialogTrigger asChild>{children}</DialogTrigger>
       <DialogContent className="bg-slate-900 border-slate-800 max-w-2xl max-h-[90vh] overflow-y-auto">
         <DialogHeader>
@@ -123,18 +153,36 @@ export function AddClientDialog({ children, stages }: AddClientDialogProps) {
             </div>
 
             <div>
-              <Label htmlFor="shipping_type" className="text-slate-200">
+              <Label htmlFor="shipping_category" className="text-slate-200">
                 Shipping Type
               </Label>
-              <Select name="shipping_type">
+              <Select value={shippingCategory} onValueChange={handleShippingCategoryChange}>
                 <SelectTrigger className="bg-slate-800 border-slate-700 text-white mt-1">
-                  <SelectValue placeholder="Select type" />
+                  <SelectValue placeholder="Select shipping type" />
+                </SelectTrigger>
+                <SelectContent className="bg-slate-800 border-slate-700">
+                  <SelectItem value="International" className="text-white">International</SelectItem>
+                  <SelectItem value="Domestic" className="text-white">Domestic</SelectItem>
+                </SelectContent>
+              </Select>
+            </div>
+
+            <div>
+              <Label htmlFor="transport_mode" className="text-slate-200">
+                Transport Mode
+              </Label>
+              <Select
+                value={transportMode}
+                onValueChange={setTransportMode}
+                disabled={!shippingCategory}
+              >
+                <SelectTrigger className="bg-slate-800 border-slate-700 text-white mt-1">
+                  <SelectValue placeholder={shippingCategory ? "Select transport mode" : "Select shipping type first"} />
                 </SelectTrigger>
                 <SelectContent className="bg-slate-800 border-slate-700">
                   <SelectItem value="Air" className="text-white">Air</SelectItem>
                   <SelectItem value="Sea" className="text-white">Sea</SelectItem>
                   <SelectItem value="Land" className="text-white">Land</SelectItem>
-                  <SelectItem value="Courier" className="text-white">Courier</SelectItem>
                 </SelectContent>
               </Select>
             </div>
