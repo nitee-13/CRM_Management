@@ -1,6 +1,7 @@
 import { createClient } from '@/lib/supabase/server'
 import { ClientsTable } from '@/components/clients/clients-table'
 import { AddClientDialog } from '@/components/clients/add-client-dialog'
+import { ExportClientsButton } from '@/components/clients/export-clients-button'
 import { Button } from '@/components/ui/button'
 import { Plus } from 'lucide-react'
 
@@ -50,12 +51,15 @@ export default async function ClientsPage({ searchParams }: ClientsPageProps) {
             Manage your client relationships
           </p>
         </div>
-        <AddClientDialog stages={stages}>
-          <Button className="bg-blue-600 hover:bg-blue-700">
-            <Plus className="h-4 w-4 mr-2" />
-            Add Client
-          </Button>
-        </AddClientDialog>
+        <div className="flex gap-3">
+          <ExportClientsButton clients={clients} />
+          <AddClientDialog stages={stages}>
+            <Button className="bg-blue-600 hover:bg-blue-700">
+              <Plus className="h-4 w-4 mr-2" />
+              Add Client
+            </Button>
+          </AddClientDialog>
+        </div>
       </div>
 
       <ClientsTable 
